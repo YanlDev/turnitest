@@ -9,17 +9,8 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body>
-<header class="absolute top-0 left-0 right-0 z-10">
-    <nav class="flex justify-between items-center px-4 sm:px-0 py-3 sm:py-4 max-w-7xl mx-auto border-b border-white/50">
-        <a href="/" class="text-lg sm:text-xl font-semibold text-white hover:text-gray-100 transition-colors">
-            Delta-Turnitin
-        </a>
-        <a href="#"
-           class="text-xs font-semibold sm:text-sm text-zinc-300 hover:text-white transition-colors border border-zinc-700 px-3 py-2 sm:px-4 rounded-lg hover:border-white">
-            Iniciar Sesión
-        </a>
-    </nav>
-</header>
+
+<x-navbar/>
 
 <main>
     <section class="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
